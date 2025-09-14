@@ -1,0 +1,158 @@
+HTML BASICS
+
+<!-- Question 1.
+ Explain the basic structure of an HTML page. Why is it important to follow this structure?-->
+
+ #Answer:-
+ Here is the basic structure of an HTMl page:-
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> TRIBUTE PAGE  </title>
+    </head>
+
+   # why is it improtant to follow this structure ?
+
+   - Search engines like google use the structured information to rank your page .
+   - Make your code cleaner, easier to read and easier for other to work on.
+   - Ensures your page looks the same across the different browsers.
+
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+
+<!--Question 2. You are building a small personal profile page . Which HTML tags wwill you use to highlight your name as a heading , describing yourself in a paragraph and emphasize a key skill ?
+For a small profile page , this is how i can use the correct HTML tags:-->
+
+#Answer:-
+     - Name as a heading :- Use "heading" tags for main heading.
+     - Description about myself:- use "paragraph" tags for writing paragraph.
+     - Emphasize a key skill :- Use "emphasis" tags for emphasis.
+
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+<!--Question 3. Look at the code below . Can you find and fix the mistake ?-->
+
+<!-- This is an HTML comment
+<h1>Welcome to my website </h1> -->
+
+#Answer:-
+
+-MISTAKE:
+The HTML comment is written incorrectly . It should be but here there is an extra space after .
+correct code :
+
+<!-- This is an HTML comment -->
+<h1>Welcome to my website</h1>
+_________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________  
+
+
+<!--Question 4. You are creating a form that asks the user to enter their name , select their country from a list , and click a button to submit . Write the HTML code for this .-->
+
+#Answer:- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Simple User Form</title>
+</head>
+<body>
+  <form class = "card" id="user form">
+    <h1> Tell us about yourself </h1>
+
+    <label for="name">Full name </label>
+    <input type = "text" id="name" name ="name" placeholder ="e.g. xyz">
+
+    <label for="country">Country</label>
+    <select id ="country" name="country">
+      <option value="India">India </option>
+       <option value="United States"> United States </option>
+        <option value="China">China </option>
+         <option value="France">France </option>
+          <option value="Germany">Germany </option>
+           <option value="Spain">Spain </option>
+           </select>
+           <br>
+
+           <button type="submit">Submit</button>
+
+
+      </form>
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+     
+<!--Question 5. Write short html code to show your favorite fruits in a bulleted list and your top 3 programming languages in a numbered list . -->
+
+#Answer:- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My favorites </title>
+</head>
+<body>
+  <strong> My favorite fruits:- </strong>
+  <ul>
+   <li> Apple </li>
+    <li>Lichi</li>
+    <li> Watermelon</li>
+    <li> Muskmelon</li>
+    <li> Grapes</li>
+    <li> Pomegranate</li>
+  </ul>
+  <br>
+
+     <strong>  My Top 3 Programming lamguage:-</strong>
+
+        <ol>
+          <li>Java</li>
+          <li>Python</li>
+          <li>Javascript</li>
+        </ol>
+
+  </body>
+
+  ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
+
+ <!--Question 6. Ravi wants to leave a note in his Html file so that only other developers can see it , not the users on the website .how should he do this ? why are such notes useful?-->
+ 
+#Answer-
+Ravi can add a comment in his HTML file . In HTMl , comments are written like this:-
+
+<!--this is a comment -->
+
+Anything inside the comment will not be displayed on the webpage . it will only be visible in the source code , so other developers can read it but users would not see it in the browser .
+
+Why are such notes useful:
+
+-It helps the developers understand sections of code quickly.
+-Useful when multiple user work on the same project .
+-Reminds developers why a particular peice of code is written in cergtain way.
+
+____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________  
+
+<!--Question 7. Here is a form snippet . Can you spot the error and rewrite the correct version?
+ <form>
+ <input name="email">
+ <select>
+ <option>India</option>
+ </select>
+ <button>Send</button>
+ </form>-->
+
+#Answer:- 
+<form>
+ <input type="email" name="email"/>
+ <select>
+ <option>India</option>
+ </select>
+ <button>Send</button>
+ </form>
+
+
+ ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
